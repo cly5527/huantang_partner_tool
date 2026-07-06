@@ -1,0 +1,25 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local user data generated after first run
+data/custom_catalog.json
+data/user_observations.json
+data/builtin_overrides.json
+data/quality_calibration.json
+
+# Release output and PyInstaller artefacts
+disk/
+build/
+dist/
+.pack/
+*.spec
